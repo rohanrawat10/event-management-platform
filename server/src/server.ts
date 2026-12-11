@@ -4,6 +4,7 @@ import cors from "cors";
 import cookieParser from "cookie-parser";
 import connectDb from "./config/db.js";
 import authRoutes from "./routes/auth.routes.js";
+import eventRoutes from "./routes/event.routes.js";
 dotenv.config();
 
 const app = express();
@@ -20,6 +21,7 @@ app.use(cookieParser());
 
 
 app.use("/api/auth",authRoutes);
+app.use("/api/events",eventRoutes)
 
 
 //Server
