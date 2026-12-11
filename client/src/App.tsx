@@ -1,7 +1,7 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom"
 import Login from "./pages/auth/Login"
 import Register from "./pages/auth/Register"
-
+import LandingPageBuilder from "./pages/events/LandingPageBuilder";
 function App() {
 
   return (
@@ -14,6 +14,13 @@ function App() {
     <Route path="/events/new" element={<h1>create event</h1>}/>
      <Route path="/events/:eventId" element={<h1>Event Details</h1>}/>
 
+
+
+         {/* landing Page */}
+
+         <Route
+      path="/events/:eventId/landing-page"
+      element={<LandingPageBuilder />}/>
     
     </Routes>
     </BrowserRouter>
